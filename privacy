@@ -1,0 +1,5 @@
+KR-Speak là ứng dụng học tiếng Hàn ngoại tuyến đặt sự an toàn thông tin của người dùng lên hàng đầu
+1. Dữ liệu học tập cá nhân, tiến trình làm bài, từ vựng ưa thích, và các bài học tự tạo hoàn toàn được lưu giữ cục bộ trên thiết bị của bạn (phương thức bảo mật tuyệt đối)
+2. Khi sử dụng tính năng Chat AI hoặc Sửa âm đàm thoại, dữ liệu âm thanh và văn bản của bài học sẽ được gửi an toàn qua mã hóa trực tiếp đến API Google Gemini để phản hồi thời gian thực. 
+Hệ thống không thu thập hay lưu giữ thông tin nhận dạng cá nhân của bạn trên bất kỳ máy chủ nào.
+3. Ứng dụng không yêu cầu các quyền nhạy cảm khác, giúp bạn có môi trường học tập an tâm và bảo mật tuyệt đối.
